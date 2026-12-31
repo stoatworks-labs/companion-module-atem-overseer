@@ -14,12 +14,12 @@ The [project page](https://stoatworks-labs.com/software/companion-atem-overseer/
 
 ## Download
 
-**[v1.0.6](https://github.com/stoatworks-labs/companion-module-atem-overseer/releases/tag/v1.0.6)**
+**[v1.0.7](https://github.com/stoatworks-labs/companion-module-atem-overseer/releases/tag/v1.0.7)**
 
 This release contains:
 
-- [`atem-overseer-1.0.6.tgz`](https://github.com/stoatworks-labs/companion-module-atem-overseer/releases/download/v1.0.6/atem-overseer-1.0.6.tgz) — npm package, 26 KB
-- [`companion-module-atem-overseer-pkg.tgz`](https://github.com/stoatworks-labs/companion-module-atem-overseer/releases/latest/download/companion-module-atem-overseer-pkg.tgz) — npm package, 26 KB
+- [`atem-overseer-1.0.7.tgz`](https://github.com/stoatworks-labs/companion-module-atem-overseer/releases/download/v1.0.7/atem-overseer-1.0.7.tgz) — npm package, 27 KB
+- [`companion-module-atem-overseer-pkg.tgz`](https://github.com/stoatworks-labs/companion-module-atem-overseer/releases/latest/download/companion-module-atem-overseer-pkg.tgz) — npm package, 27 KB
 
 All builds, checksums and release notes: [github.com/stoatworks-labs/companion-module-atem-overseer/releases](https://github.com/stoatworks-labs/companion-module-atem-overseer/releases).
 
